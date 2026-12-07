@@ -1,0 +1,10 @@
+# ПАТЧ-7: запрет прямой отдачи чувствительных файлов (Apache 2.4+)
+<FilesMatch "\.(sql|sh|py|ini|lock|log|json|md)$">
+    Require all denied
+</FilesMatch>
+
+<Files "verify_all.php">
+    Require all denied
+</Files>
+
+Options -Indexes
