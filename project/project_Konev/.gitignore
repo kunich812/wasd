@@ -1,0 +1,22 @@
+# Python-окружение (восстанавливается через requirements.txt)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Генерируемые артефакты
+admin/selenium_report.json
+admin/selenium_running.lock
+captcha_tmp/*
+!captcha_tmp/.htaccess
+
+# Локальные секреты — в репозиторий никогда
+password.txt
+secrets.ini
+
+# Настройки IDE
+.idea/
+.vscode/
+# ПАТЧ-10: файлы резервных копий и их логи
+backups/
+admin/audit_backup.log

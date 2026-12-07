@@ -1,0 +1,6 @@
+# ПАТЧ-7: картинки капчи доступны, служебные файлы и листинг — нет
+Options -Indexes
+
+<FilesMatch "\.(txt|json|lock|log)$">
+    Require all denied
+</FilesMatch>
